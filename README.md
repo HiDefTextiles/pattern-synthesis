@@ -51,7 +51,7 @@ the open items are in [`TODO.md`](TODO.md).
 
 One text file per chart, one line per row: `1` stitch, `0` background, and `.`
 empty space (knitted as `0` unless something is filled in). The corpus is the
-[Sjonabok](https://github.com/sjonabok/Sjonabok) repository, included as
+[digitiser](https://github.com/sjonabok/digitiser) repository, included as
 the submodule `data/sjonabok/`.
 
 ## Licence and credit
