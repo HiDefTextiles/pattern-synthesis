@@ -51,7 +51,7 @@ website:
         href: about.qmd
     right:
       - text: "Sjónabók gallery"
-        href: https://hideftextiles.github.io/Sjonabok/
+        href: https://sjonabok.github.io/
     tools:
       - icon: github
         href: https://github.com/HiDefTextiles/pattern-synthesis
@@ -62,7 +62,7 @@ website:
       patterns in *Íslensk sjónabók* (2009) from Þjóðminjasafn Íslands and Nationalmuseet.
     right:
       - text: "Sjónabók gallery"
-        href: https://hideftextiles.github.io/Sjonabok/
+        href: https://sjonabok.github.io/
       - text: "HiDef textíll"
         href: https://hideftextiles.github.io/
       - icon: github
