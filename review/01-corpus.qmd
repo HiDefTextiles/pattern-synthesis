@@ -12,7 +12,7 @@ book ships with a CD of `.eps` figures.
 
 Two copies exist:
 
-* **HiDefTextiles/Sjonabok on GitHub** (pinned here as
+* **sjonabok/Sjonabok on GitHub** (pinned here as
   `data/sjonabok`): 600 `patterns/min/*.txt` files (bands stored as one
   repeat unit, listed in `patterns/repeats.csv`) and the Python
   converters. No EPS files are published.

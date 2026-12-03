@@ -45,7 +45,7 @@ book:
         href: https://hideftextiles.github.io/pattern-synthesis/about.html
     right:
       - text: "Sjónabók gallery"
-        href: https://hideftextiles.github.io/Sjonabok/
+        href: https://sjonabok.github.io/
     tools:
       - icon: github
         href: https://github.com/HiDefTextiles/pattern-synthesis
@@ -56,7 +56,7 @@ book:
       patterns in *Íslensk sjónabók* (2009) from Þjóðminjasafn Íslands and Nationalmuseet.
     right:
       - text: "Sjónabók gallery"
-        href: https://hideftextiles.github.io/Sjonabok/
+        href: https://sjonabok.github.io/
       - text: "HiDef textíll"
         href: https://hideftextiles.github.io/
       - icon: github
